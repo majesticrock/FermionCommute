@@ -34,13 +34,13 @@ std::vector<WickOperatorTemplate> LatticeCUT::templates() const {
 std::vector<TermCollector> LatticeCUT::XP_basis() const {
     return {// 0: f + f^+
             TermCollector({Term(1, std::vector<Operator>({c_minus_k, c_k})),
-                               Term(1, std::vector<Operator>({c_k_dagger, c_minus_k_dagger}))}),
+                           Term(1, std::vector<Operator>({c_k_dagger, c_minus_k_dagger}))}),
             // 1: n_up + down
             TermCollector({Term(1, std::vector<Operator>({c_k_dagger, c_k})),
-                               Term(1, std::vector<Operator>({c_minus_k_dagger, c_minus_k}))}),
+                           Term(1, std::vector<Operator>({c_minus_k_dagger, c_minus_k}))}),
             // 2: f - f^+
             TermCollector({Term(1, std::vector<Operator>({c_minus_k, c_k})),
-                               Term(-1, std::vector<Operator>({c_k_dagger, c_minus_k_dagger}))})};
+                           Term(-1, std::vector<Operator>({c_k_dagger, c_minus_k_dagger}))})};
 }
 
 std::vector<TermCollector> LatticeCUT::STD_basis() const {
@@ -49,7 +49,7 @@ std::vector<TermCollector> LatticeCUT::STD_basis() const {
             TermCollector({Term(1, std::vector<Operator>({c_k_dagger, c_minus_k_dagger}))}),
             // n_up + down
             TermCollector({Term(1, std::vector<Operator>({c_k_dagger, c_k})),
-                               Term(1, std::vector<Operator>({c_minus_k_dagger, c_minus_k}))})};
+                           Term(1, std::vector<Operator>({c_minus_k_dagger, c_minus_k}))})};
 }
 
 std::vector<std::unique_ptr<WickSymmetry>> LatticeCUT::symmetries() const {

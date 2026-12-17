@@ -190,8 +190,8 @@ int main(int argc, char** argv) {
         term_vec commute_with_H = commutator(H, basis[i]);
         commute_with_H.clean_up();
         if (debug)
-            std::cout << "\\begin{align*}\n\t[ H, " << basis[i].to_string_without_prefactor() << " ] =" << commute_with_H
-                      << "\\end{align*}" << std::endl;
+            std::cout << "\\begin{align*}\n\t[ H, " << basis[i].to_string_without_prefactor()
+                      << " ] =" << commute_with_H << "\\end{align*}" << std::endl;
 
         for (std::size_t j = 0U; j < basis.size(); ++j) {
             if (print) {
